@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WailDzs | Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="space-canvas"></canvas>
+
+    <main class="scene">
+        <div class="card-panel" id="tilt-card">
+            
+            <!-- TOP SECTION -->
+            <div class="top-section">
+                <!-- Image -->
+                <div class="img-col">
+                    <div class="img-wrapper" id="profile-tracker">
+                        <div class="glow-effect"></div>
+                        <!-- Change src to your local image 'profile.jpg' -->
+                        <img src="profile.png" alt="WailDzs" class="avatar">
+                    </div>
+                </div>
+
+                <!-- Text -->
+                <div class="text-col">
+                    <div class="header-text">
+                        <h1>WailDzs</h1>
+                        <span class="username">Wail</span>
+                    </div>
+
+                    <div class="bio-text">
+                        <p class="roles">
+                            Professional <span class="red">Gamer</span> • 
+                            Passionate <span class="red">Developer</span> • 
+                            Creative <span class="red">Editor</span>
+                        </p>
+                        
+                        <div class="typing-area">
+                            <span class="bar">|</span> 
+                            <span id="typewriter"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOTTOM SECTION (Buttons) -->
+            <div class="bottom-section">
+                <div class="buttons-grid">
+                    
+                    <a href="https://www.instagram.com/waildzs/" target="_blank" class="btn instagram">
+                        <i class="fab fa-instagram"></i> <span>Instagram</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/waildzs" target="_blank" class="btn facebook">
+                        <i class="fab fa-facebook"></i> <span>Facebook</span>
+                    </a>
+
+                    <a href="https://discord.gg/7xeTkZpSKw" target="_blank" class="btn discord">
+                        <i class="fab fa-discord"></i> <span>Discord</span>
+                    </a>
+
+                    <a href="https://github.com/waildzse" target="_blank" class="btn github">
+                        <i class="fab fa-github"></i> <span>GitHub</span>
+                    </a>
+
+                    <!-- COPY ACTION: Steam -->
+                    <div class="btn steam" onclick="copyToClipboard('WailDze', this)">
+                        <i class="fab fa-steam"></i> <span class="btn-text">Steam</span>
+                    </div>
+
+                    <!-- COPY ACTION: Epic Games -->
+                    <div class="btn epic" onclick="copyToClipboard('Wail_Dze', this)">
+                        <i class="fas fa-gamepad"></i> <span class="btn-text">Epic Games</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER CREDIT -->
+        <div class="footer-credit">
+            Made by <span class="maker">WailDzse</span> for <span class="owner">WailDzs</span>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
